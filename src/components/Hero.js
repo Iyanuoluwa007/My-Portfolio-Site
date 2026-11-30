@@ -12,7 +12,7 @@ const fadeUp = (delay = 0) => ({
 
 const stats = [
   { value: "15+", label: "Projects built" },
-  { value: "5+", label: "Years building" },
+  { value: "2019", label: "Building since" },
   { value: "10+", label: "Live deployments" },
 ];
 

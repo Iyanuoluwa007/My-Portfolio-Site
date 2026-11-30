@@ -19,7 +19,7 @@ const S = {
 };
 
 const highlights = [
-  "MSc Robotics & Automation",
+  "MSc Robotics & Automation (Distinction), University of Salford",
   "BEng Electrical & Electronics Engineering",
   "ROS2 & Autonomous Systems",
   "Deep Learning & Computer Vision",
@@ -58,8 +58,8 @@ export default function About() {
                 style={{ color:"#818CF8", textDecoration:"none", borderBottom:"1px solid rgba(129,140,248,0.4)" }}>
                 Sentinel Quant
               </a>{" "}is a live-deployed AI algorithmic trading system managing real capital across
-              two brokers, with full system monitoring, automated audit pipelines, and a
-              private React dashboard.{" "}
+              two brokers, with full system monitoring, automated audit pipelines, a private
+              live terminal, and a public paper-trading dashboard.{" "}
               <a href="https://signlytic-ai-website.vercel.app" target="_blank" rel="noopener noreferrer"
                 style={{ color:"#818CF8", textDecoration:"none", borderBottom:"1px solid rgba(129,140,248,0.4)" }}>
                 Signlytic AI

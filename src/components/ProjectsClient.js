@@ -19,10 +19,10 @@ export default function ProjectsClient() {
           <div>
             <span className="section-label" style={{ marginBottom:12 }}>03 — Projects</span>
             <h2 style={{ fontFamily:"'Space Grotesk',system-ui,sans-serif", fontSize:"clamp(28px,4vw,44px)", fontWeight:700, color:"#F0F0F8", letterSpacing:"-0.02em", margin:0 }}>
-              Open Source Work
+              Selected Work
             </h2>
             <p style={{ fontSize:15, color:"#6C7D96", marginTop:8, fontFamily:"'DM Sans',sans-serif", fontWeight:300 }}>
-              A focused selection of production systems and engineering experiments.
+              Open-source systems, production apps built under contract, and engineering experiments.
             </p>
           </div>
           <a href="https://github.com/Iyanuoluwa007" target="_blank" rel="noopener noreferrer"

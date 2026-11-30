@@ -10,7 +10,7 @@ const inView = (delay = 0) => ({
 
 const skillGroups = [
   { category:"Robotics & Autonomy", color:"#6366F1", skills:["ROS2","SLAM","Motion Planning","Sensor Fusion","CARLA Simulator","ABB RobotStudio","RAPID Programming","Path Following"] },
-  { category:"Computer Vision & AI", color:"#818CF8", skills:["YOLOv5 / v8 / v11","ByteTrack","StrongSORT","Video-SWIN Transformer","MediaPipe","OpenCV","Object Detection","Gesture Recognition"] },
+  { category:"Computer Vision & AI", color:"#818CF8", skills:["YOLOv8 / v11","ByteTrack","StrongSORT","Video-SWIN Transformer","MediaPipe","OpenCV","Object Detection","Gesture Recognition"] },
   { category:"Deep Learning", color:"#A5B4FC", skills:["PyTorch","Transformer Architecture","Temporal Models","Custom Training Pipelines","RAG Systems","LLM Integration","Multi-Agent AI","Reinforcement Learning"] },
   { category:"Languages & Tools", color:"#C7D2FE", skills:["Python","JavaScript / TypeScript","C / C++","Next.js","Docker","Git / GitHub","Linux / Bash","REST APIs"] },
 ];

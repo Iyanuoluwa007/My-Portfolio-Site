@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Portrait from "./Portrait";
+import { CV_URL } from "@/data/site";
 
 const inView = (delay = 0) => ({
   initial: { opacity: 0, y: 20 },
@@ -97,7 +98,7 @@ export default function Contact() {
 
             {/* CV */}
             <div style={{ marginTop:16, paddingTop:16, borderTop:"1px solid rgba(255,255,255,0.07)" }}>
-              <a href="https://drive.google.com/file/d/1QwpycQIutZnM9STD5lv9PMcv4v3nZxjS/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+              <a href={CV_URL} target="_blank" rel="noopener noreferrer"
                 style={{ display:"flex", alignItems:"center", justifyContent:"space-between", padding:"13px 16px", borderRadius:12, border:"1px solid rgba(99,102,241,0.3)", background:"rgba(99,102,241,0.07)", textDecoration:"none", transition:"all 0.2s" }}
                 onMouseEnter={e => e.currentTarget.style.background="rgba(99,102,241,0.13)"}
                 onMouseLeave={e => e.currentTarget.style.background="rgba(99,102,241,0.07)"}

@@ -4,7 +4,7 @@ export const projects = [
   {
     title: "Signlytic AI",
     subtitle: "Bidirectional British Sign Language Translation System",
-    description: "Real-time BSL translation system using MediaPipe Holistic and Video-SWIN-T trained on 5,200+ sign sequences — achieving 100% Top-1 accuracy. Deployed as a Chrome extension with a Three.js 3D avatar and four caption integrations.",
+    description: "Real-time BSL translation system using MediaPipe Holistic and Video-SWIN-T, matching against a 5,203-sign dictionary. Reaches 72.34% Top-1 (95.03% Top-5) on BSL-100 and 59.26% Top-1 (89.04% Top-5) on BSL-500. Ships as a Chrome extension with a Three.js 3D avatar and a Windows and Mac desktop app in public beta.",
     tags: ["Python", "MediaPipe", "PyTorch", "FastAPI", "Chrome Extension"],
     links: [
       { label: "Repository", href: "https://github.com/Iyanuoluwa007/Signlytic-Overlay" },
@@ -14,11 +14,31 @@ export const projects = [
   {
     title: "Sentinel Quant v3.2",
     subtitle: "Live AI Algorithmic Trading System",
-    description: "Dual-broker AI trading system managing live capital across Alpaca and Trading 212 with Docker orchestration, VIX regime detection, three autonomous strategy sleeves, and a 138-check automated audit.",
+    description: "Dual-broker AI trading system managing live capital across Alpaca and Trading 212 since March 2026, with Docker orchestration, VIX regime detection, three autonomous strategy sleeves, and a 138-check automated audit, plus a public paper-trading dashboard.",
     tags: ["Python", "Alpaca API", "Trading212", "Docker", "Next.js"],
     links: [
       { label: "Repository", href: "https://github.com/Iyanuoluwa007/Sentinel-Quant_PE" },
-      { label: "Demo", href: "https://sentinel-quant-dashboard.vercel.app" },
+      { label: "Paper dashboard", href: "https://sentinel-quant-dashboard.vercel.app" },
+    ],
+  },
+  {
+    title: "NorrenWorld",
+    subtitle: "Contract · Norrenberger Financial Group",
+    description: "Production investment app for Norrenberger Financial Group. Architected the full-stack layer behind portfolio management, analytics and goal-based investing. 18,642 first-time iOS downloads in 90 days (App Store Connect) and 7K+ Android downloads (Google Play Console).",
+    tags: ["Contract", "Mobile", "Full-Stack", "FinTech"],
+    links: [
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.norrenberger.nicmlmobile" },
+      { label: "App Store", href: "https://apps.apple.com/ng/app/norrenworld/id6502291999" },
+    ],
+  },
+  {
+    title: "First Edge",
+    subtitle: "Contract · First Asset Management",
+    description: "Production mutual-fund investment app for First Asset Management (FirstHoldCo group). Built the mobile experience and supporting services for account access, payments, fund subscriptions and portfolio records. Named in ITPulse as one of the engineers behind it.",
+    tags: ["Contract", "Mobile", "MVVM", "FinTech"],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/us/app/first-edge/id6759828990" },
+      { label: "ITPulse article", href: "https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream" },
     ],
   },
   {

@@ -219,10 +219,11 @@ export default function Publications() {
         <motion.div {...inView()} style={{ marginBottom: 48 }}>
           <span className="section-label" style={{ marginBottom: 12 }}>04 — Publications</span>
           <h2 style={{ fontFamily: "'Space Grotesk',system-ui,sans-serif", fontSize: "clamp(28px,4vw,44px)", fontWeight: 700, color: "#F0F0F8", letterSpacing: "-0.02em", margin: 0 }}>
-            Research & Publications
+            Technical Reports
           </h2>
           <p style={{ fontSize: 15, color: "#6C7D96", marginTop: 8, maxWidth: 520, lineHeight: 1.7, fontFamily: "'DM Sans',sans-serif", fontWeight: 300 }}>
-            Peer-archived research in AI governance, robotic perception, and embedded robotic systems.
+            Technical reports (Zenodo) in AI governance, robotic perception, and embedded robotic systems:
+            585 views and 446 downloads across four reports.
           </p>
         </motion.div>
 

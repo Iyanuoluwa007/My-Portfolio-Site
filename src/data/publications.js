@@ -3,7 +3,7 @@
 export const publications = [
   {
     id: "zenodo-19284847",
-    type: "Research Paper",
+    type: "Technical Report",
     title:
       "Sentinel Quant: A Human-in-the-Loop Multi-Model Portfolio Management System with Formal AI Governance Architecture",
     authors: "Oke, I. E.",
@@ -28,7 +28,7 @@ export const publications = [
   },
   {
     id: "zenodo-18751702",
-    type: "Research Paper",
+    type: "Technical Report",
     title:
       "Robotic Vision with Deep Learning: Real-Time Object Detection and Tracking for Autonomous Mobile Robots Using Convolutional Neural Networks",
     authors: "Oke, I. E.",
@@ -56,7 +56,7 @@ export const publications = [
   },
   {
     id: "zenodo-18751803",
-    type: "Research Paper",
+    type: "Technical Report",
     title:
       "Comparative Analysis of AI and Optimization Methods for Inverse Kinematics in 7-DOF Robotic Systems",
     authors: "Oke Iyanuoluwa Enoch",
@@ -73,7 +73,7 @@ export const publications = [
   },
   {
     id: "zenodo-18751778",
-    type: "Research Paper",
+    type: "Technical Report",
     title:
       "ZetaBot: Mobile Robotic Platform with Live Video Streaming and 6-DOF Arm",
     authors: "Oke Iyanuoluwa Enoch",

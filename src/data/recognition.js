@@ -8,34 +8,85 @@
 
 export const highlights = [
   {
+    id: "open-source-summary",
+    kind: "Open Source",
+    title: "88 Merged Pull Requests in Third-Party Repositories",
+    org: "Microsoft Olive · Intel OpenVINO · Roboflow supervision · ROS 2 Navigation2 · claude-mem · PraisonAI",
+    period: "2026",
+    description:
+      "Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Roboflow supervision 0.31.3 and REA agents. 28 merged pull requests to supervision (51K+ stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (120K+ stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.",
+    stats: [
+      { value: "88", label: "Merged pull requests" },
+      { value: "14", label: "Repositories" },
+      { value: "Top 20", label: "supervision all-time" },
+      { value: "2", label: "Release-note credits" },
+    ],
+    tags: ["Open Source", "Computer Vision", "Robotics", "Python"],
+    links: [
+      { label: "supervision 0.31.3 release notes", href: "https://github.com/roboflow/supervision/releases/tag/0.31.3" },
+      { label: "REA agents 6.7.0 release notes", href: "https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0" },
+      { label: "OpenVINO #38942", href: "https://github.com/openvinotoolkit/openvino/pull/38942" },
+      { label: "OpenVINO issue #23611", href: "https://github.com/openvinotoolkit/openvino/issues/23611" },
+      { label: "supervision contributors", href: "https://github.com/roboflow/supervision/graphs/contributors" },
+      { label: "GitHub profile", href: "https://github.com/Iyanuoluwa007" },
+    ],
+  },
+  {
+    id: "sgit-2026",
+    kind: "Speaking",
+    title: "Invited Speaker, SGIT 2026",
+    org: "Students and Graduates in Tech · University of Bradford",
+    period: "22 October 2026",
+    description:
+      "Invited to give my own session, \"Building Intelligent Systems: AI, Machine Learning and Robotics in the Real World\", at the SGIT 2026 conference at the University of Bradford, on a programme that also included the Mayor of Bradford and a keynote from Barclays Eagle Labs.",
+    stats: [
+      { value: "1", label: "Individual session" },
+      { value: "2026", label: "Conference year" },
+    ],
+    tags: ["Public Speaking", "AI", "Robotics", "Community"],
+    links: [],
+  },
+  {
+    id: "itpulse-first-edge",
+    kind: "Press",
+    title: "Named in ITPulse: First Edge",
+    org: "ITPulse.com.ng",
+    period: "7 August 2025",
+    description:
+      "ITPulse's article \"First Edge is FirstHoldCo's bet that mutual funds can go mainstream\" names me as one of the engineers behind the mobile experience and supporting services of First Edge, the investment app of First Asset Management.",
+    stats: [
+      { value: "2025", label: "Published" },
+      { value: "Contract", label: "Engagement" },
+    ],
+    tags: ["Press", "FinTech", "Mobile"],
+    links: [
+      { label: "Read the article", href: "https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream" },
+    ],
+  },
+  {
     id: "praisonai",
     kind: "Open Source",
-    title: "Top 20 Contributor — PraisonAI",
+    title: "Contributor, PraisonAI",
     org: "MervinPraison/PraisonAI",
     period: "2026",
     description:
-      "Among the top 20 contributors to PraisonAI, an open-source multi-agent AI framework with over 8,000 GitHub stars. My contributions included improvements to agent termination and telemetry correctness, Windows compatibility, LiteLLM fallback support, and substantial hardening of the integration test suite.",
+      "Ranked #24 of 66 contributors in 2026 to PraisonAI, an open-source multi-agent AI framework with nearly 10,000 GitHub stars. My contributions included improvements to agent termination and telemetry correctness, Windows compatibility, LiteLLM fallback support, and substantial hardening of the integration test suite.",
     stats: [
-      { value: "#17", label: "Contributor rank" },
-      { value: "11", label: "Pull requests merged" },
+      { value: "#24 of 66", label: "Contributors in 2026" },
+      { value: "10", label: "Pull requests merged" },
       { value: "389+", label: "Lines contributed" },
     ],
     tags: ["Multi-Agent AI", "Python", "Open Source", "Testing"],
     links: [
-      { label: "Contributor graph", href: "https://github.com/MervinPraison/PraisonAI/graphs/contributors?from=02%2F05%2F2026" },
-      { label: "Merged pull requests", href: "https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Aclosed" },
+      { label: "Contributor graph", href: "https://github.com/MervinPraison/PraisonAI/graphs/contributors" },
+      { label: "Merged pull requests", href: "https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3AIyanuoluwa007+is%3Amerged" },
       { label: "Repository", href: "https://github.com/MervinPraison/PraisonAI" },
     ],
     images: [
       {
-        src: "/evidence/praisonai-contributors.png",
-        alt: "GitHub contributor graph for MervinPraison/PraisonAI showing Iyanuoluwa007 ranked 17th",
-        caption: "Contributor graph — ranked #17",
-      },
-      {
         src: "/evidence/praisonai-pull-requests.png",
-        alt: "GitHub pull request list showing 11 closed pull requests authored by Iyanuoluwa007 in PraisonAI",
-        caption: "11 pull requests closed and merged",
+        alt: "GitHub pull request list showing pull requests authored by Iyanuoluwa007 in PraisonAI, 10 of them merged",
+        caption: "10 pull requests merged",
       },
     ],
   },
@@ -105,6 +156,23 @@ export const highlights = [
       },
     ],
   },
+  {
+    id: "nijotech-review",
+    kind: "Peer Review",
+    title: "Reviewer, Nigerian Journal of Technology",
+    org: "NIJOTECH",
+    period: "2026",
+    description:
+      "Reviewer for the Nigerian Journal of Technology (NIJOTECH), assessing manuscripts in applied machine learning, including work on drought forecasting, federated learning for agriculture and breast cancer detection.",
+    stats: [
+      { value: "4", label: "Manuscripts reviewed" },
+      { value: "2026", label: "Review year" },
+    ],
+    tags: ["Peer Review", "Machine Learning", "Academic Service"],
+    links: [
+      { label: "NIJOTECH", href: "https://nijotech.com" },
+    ],
+  },
 ];
 
 export const articles = [
@@ -116,7 +184,7 @@ export const articles = [
       "How to Build a Real-Time Object Detection and Tracking Pipeline with ROS 2 and YOLOv11",
     date: "25 July 2026",
     description:
-      "A full tutorial on building a production-ready robotic perception system: ROS 2 integration, YOLOv11 detection, ByteTrack multi-object tracking, and ONNX optimisation for deployment on edge hardware. Published by freeCodeCamp and promoted to their 2.2M+ followers on X and LinkedIn.",
+      "A full tutorial on building a production-ready robotic perception system: ROS 2 integration, YOLOv11 detection, ByteTrack multi-object tracking, and ONNX optimisation for deployment on edge hardware. Published by freeCodeCamp and promoted to their 2.2M+ followers on X and LinkedIn; the X post alone reached 26.2K views.",
     tags: ["ROS 2", "YOLOv11", "ByteTrack", "ONNX"],
     url: "https://www.freecodecamp.org/news/how-to-build-a-real-time-object-detection-and-tracking-pipeline-with-ros-2-and-yolov11/",
     // Where freeCodeCamp promoted the article to their own audience.

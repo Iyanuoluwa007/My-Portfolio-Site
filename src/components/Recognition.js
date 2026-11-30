@@ -69,6 +69,7 @@ function DisclosureButton({ expanded, onClick, controls, label }) {
 }
 
 function LinkRow({ links }) {
+  if (!links?.length) return null;
   return (
     <div style={{ display: "flex", flexWrap: "wrap", gap: 14, paddingTop: 12, borderTop: "1px solid rgba(255,255,255,0.05)", marginTop: "auto" }}>
       {links.map(({ label, href }) => (
@@ -258,14 +259,14 @@ export default function Recognition() {
             Writing &amp; Recognition
           </h2>
           <p style={{ fontSize: 15, color: "#6C7D96", marginTop: 8, maxWidth: 560, lineHeight: 1.7, fontFamily: "'DM Sans',sans-serif", fontWeight: 300 }}>
-            Open source contribution, academic peer review, and technical writing published by leading
-            engineering platforms.
+            Open source contribution, invited talks, press coverage, academic peer review, and technical
+            writing published by leading engineering platforms.
           </p>
         </motion.div>
 
         {/* Open source & peer review */}
         <motion.h3 {...inView(0.05)} style={subHeading}>
-          Open Source &amp; Peer Review
+          Open Source, Speaking, Press &amp; Peer Review
         </motion.h3>
         <div className="rec-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, alignItems: "start", marginBottom: 56 }}>
           {highlights.map((item, i) => (
