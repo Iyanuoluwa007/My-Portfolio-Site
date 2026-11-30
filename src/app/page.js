@@ -5,8 +5,13 @@ import Projects from "@/components/Projects";
 import Publications from "@/components/Publications";
 import Recognition from "@/components/Recognition";
 import Contact from "@/components/Contact";
+import { getOpenSourceStats } from "@/lib/openSource";
 
-export default function Home() {
+// Re-render at most once a day so the open-source figures stay current.
+export const revalidate = 86400;
+
+export default async function Home() {
+  const openSource = await getOpenSourceStats();
   return (
     <>
       <Hero />
@@ -14,7 +19,7 @@ export default function Home() {
       <Skills />
       <Projects />
       <Publications />
-      <Recognition />
+      <Recognition openSource={openSource} />
       <Contact />
     </>
   );

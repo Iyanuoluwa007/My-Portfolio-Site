@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { highlights, articles } from "@/data/recognition";
+import { buildHighlights, articles } from "@/data/recognition";
 
 const inView = (delay = 0) => ({
   initial: { opacity: 0, y: 20 },
@@ -246,7 +246,8 @@ function ArticleCard({ item, index }) {
   );
 }
 
-export default function Recognition() {
+export default function Recognition({ openSource }) {
+  const highlights = buildHighlights(openSource);
   return (
     <section id="recognition" style={{ position: "relative", padding: "96px 0", overflow: "hidden" }}>
       <div className="orb" style={{ width: 420, height: 420, left: -120, top: "25%", background: "radial-gradient(circle, rgba(129,140,248,0.07), transparent 70%)" }} />

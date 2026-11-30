@@ -6,18 +6,33 @@
 // actually exists: a missing file is caught and hidden at runtime, so the card
 // degrades cleanly to its stat block rather than showing a broken image.
 
-export const highlights = [
-  {
+// Fallback open-source figures, used when the live stats cannot be fetched.
+// The live copy is data/open-source.json in the GitHub profile repository,
+// refreshed daily by its "Update open-source stats" workflow (see
+// src/lib/openSource.js).
+export const openSourceFallback = {
+  updated: "2026-11-30",
+  totalMerged: 88,
+  totalRepos: 14,
+  supervisionMerged: 28,
+  supervisionStars: 51753,
+  claudeMemStars: 120744,
+};
+
+const kStars = (n) => `${Math.floor(n / 1000)}K+`;
+
+function openSourceHighlight(s) {
+  return {
     id: "open-source-summary",
     kind: "Open Source",
-    title: "88 Merged Pull Requests in Third-Party Repositories",
+    title: `${s.totalMerged} Merged Pull Requests in Third-Party Repositories`,
     org: "Microsoft Olive · Intel OpenVINO · Roboflow supervision · ROS 2 Navigation2 · claude-mem · PraisonAI",
-    period: "2026",
+    period: `Updated ${s.updated}`,
     description:
-      "Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Roboflow supervision 0.31.3 and REA agents. 28 merged pull requests to supervision (51K+ stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (120K+ stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.",
+      `Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Roboflow supervision 0.31.3 and REA agents. ${s.supervisionMerged} merged pull requests to supervision (${kStars(s.supervisionStars)} stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (${kStars(s.claudeMemStars)} stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.`,
     stats: [
-      { value: "88", label: "Merged pull requests" },
-      { value: "14", label: "Repositories" },
+      { value: String(s.totalMerged), label: "Merged pull requests" },
+      { value: String(s.totalRepos), label: "Repositories" },
       { value: "Top 20", label: "supervision all-time" },
       { value: "2", label: "Release-note credits" },
     ],
@@ -30,7 +45,16 @@ export const highlights = [
       { label: "supervision contributors", href: "https://github.com/roboflow/supervision/graphs/contributors" },
       { label: "GitHub profile", href: "https://github.com/Iyanuoluwa007" },
     ],
-  },
+  };
+}
+
+// Highlight cards with the open-source card built from `stats` (live figures
+// merged over the fallback).
+export function buildHighlights(stats = openSourceFallback) {
+  return [openSourceHighlight(stats), ...otherHighlights];
+}
+
+const otherHighlights = [
   {
     id: "sgit-2026",
     kind: "Speaking",
@@ -174,6 +198,8 @@ export const highlights = [
     ],
   },
 ];
+
+export const highlights = buildHighlights();
 
 export const articles = [
   {
