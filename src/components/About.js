@@ -63,8 +63,9 @@ export default function About() {
               <a href="https://signlytic-ai-website.vercel.app" target="_blank" rel="noopener noreferrer"
                 style={{ color:"#818CF8", textDecoration:"none", borderBottom:"1px solid rgba(129,140,248,0.4)" }}>
                 Signlytic AI
-              </a>{" "}is a bidirectional BSL translation
-              system engineered end-to-end. Every project is built to production standard.
+              </a>{" "}is an open-source, bidirectional BSL and English
+              translation system engineered end-to-end, shipped as a free beta Chrome
+              extension and desktop app. Every project is built to production standard.
             </motion.p>
             <motion.div {...inView(0.4)} style={{ display:"flex", flexDirection:"column", gap:10 }}>
               {highlights.map((h) => (

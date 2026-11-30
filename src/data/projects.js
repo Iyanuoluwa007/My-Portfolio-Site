@@ -3,11 +3,12 @@
 export const projects = [
   {
     title: "Signlytic AI",
-    subtitle: "Bidirectional British Sign Language Translation System",
-    description: "Real-time BSL translation system using MediaPipe Holistic and Video-SWIN-T, matching against a 5,203-sign dictionary. Reaches 72.34% Top-1 (95.03% Top-5) on BSL-100 and 59.26% Top-1 (89.04% Top-5) on BSL-500. Ships as a Chrome extension with a Three.js 3D avatar and a Windows and Mac desktop app in public beta.",
-    tags: ["Python", "MediaPipe", "PyTorch", "FastAPI", "Chrome Extension"],
+    subtitle: "Open-Source Bidirectional BSL and English Translation",
+    description: "BSL video is matched against 5,203 BSLDict signs with Video-SWIN-T and turned into English text and speech; English speech or text becomes BSL glosses signed by a 2D skeleton or a Three.js 3D avatar. A BSL-500 research model reaches 59.26% Top-1 (89.04% Top-5) on its validation split, and gloss-to-English scores ROUGE-L 0.87 on a 120-sentence benchmark. Free beta Chrome extension and Windows and Mac desktop app.",
+    tags: ["Python", "PyTorch", "Video-SWIN", "Whisper", "Three.js", "Chrome Extension"],
     links: [
-      { label: "Repository", href: "https://github.com/Iyanuoluwa007/Signlytic-Overlay" },
+      { label: "Repository", href: "https://github.com/Iyanuoluwa007/Signlytic_AI" },
+      { label: "Apps", href: "https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases" },
       { label: "Website", href: "https://signlytic-ai-website.vercel.app" },
     ],
   },
