@@ -12,7 +12,7 @@
 // src/lib/openSource.js).
 export const openSourceFallback = {
   updated: "2026-11-30",
-  totalMerged: 88,
+  totalMerged: 89,
   totalRepos: 14,
   supervisionMerged: 28,
   supervisionStars: 51753,
@@ -29,15 +29,18 @@ function openSourceHighlight(s) {
     org: "Microsoft Olive · Intel OpenVINO · Roboflow supervision · ROS 2 Navigation2 · claude-mem · PraisonAI",
     period: `Updated ${s.updated}`,
     description:
-      `Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Roboflow supervision 0.31.3 and REA agents. ${s.supervisionMerged} merged pull requests to supervision (${kStars(s.supervisionStars)} stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (${kStars(s.claudeMemStars)} stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.`,
+      `Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Microsoft Visual Studio Code 1.147, Roboflow supervision 0.31.3 and REA agents. Listed as a creator of the skfolio v1.15.9 portfolio optimisation release, archived on Zenodo, following 3 merged pull requests. ${s.supervisionMerged} merged pull requests to supervision (${kStars(s.supervisionStars)} stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (${kStars(s.claudeMemStars)} stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.`,
     stats: [
       { value: String(s.totalMerged), label: "Merged pull requests" },
       { value: String(s.totalRepos), label: "Repositories" },
       { value: "Top 20", label: "supervision all-time" },
-      { value: "2", label: "Release-note credits" },
+      { value: "3", label: "Projects crediting me in release notes" },
     ],
     tags: ["Open Source", "Computer Vision", "Robotics", "Python"],
     links: [
+      { label: "VS Code 1.147 release notes", href: "https://code.visualstudio.com/updates/v1_147" },
+      { label: "VS Code #346122", href: "https://github.com/microsoft/vscode/pull/346122" },
+      { label: "skfolio v1.15.9 on Zenodo", href: "https://zenodo.org/records/24721094" },
       { label: "supervision 0.31.3 release notes", href: "https://github.com/roboflow/supervision/releases/tag/0.31.3" },
       { label: "REA agents 6.7.0 release notes", href: "https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0" },
       { label: "OpenVINO #38942", href: "https://github.com/openvinotoolkit/openvino/pull/38942" },
@@ -85,6 +88,23 @@ const otherHighlights = [
     tags: ["Press", "FinTech", "Mobile"],
     links: [
       { label: "Read the article", href: "https://itpulse.com.ng/first-edge-is-firstholdcos-bet-that-mutual-funds-can-go-mainstream" },
+    ],
+  },
+  {
+    id: "techeconomy-norrenworld",
+    kind: "Press",
+    title: "Featured in Techeconomy: NorrenWorld",
+    org: "Techeconomy.ng · by Adetunji Tobi",
+    period: "10 August 2025",
+    description:
+      "Techeconomy's article \"Can Wealth Management Scale Without Losing Trust?\" quotes Norrenberger's Lead Software Engineer crediting much of NorrenWorld's technical execution and problem-solving to me, for my work across its customer interface, backend services, databases and cloud delivery.",
+    stats: [
+      { value: "2025", label: "Published" },
+      { value: "Contract", label: "Engagement" },
+    ],
+    tags: ["Press", "FinTech", "Full-Stack"],
+    links: [
+      { label: "Read the article", href: "https://techeconomy.ng/can-wealth-management-scale-without-losing-trust" },
     ],
   },
   {

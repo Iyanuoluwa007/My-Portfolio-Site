@@ -30,6 +30,7 @@ export const projects = [
     links: [
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.norrenberger.nicmlmobile" },
       { label: "App Store", href: "https://apps.apple.com/ng/app/norrenworld/id6502291999" },
+      { label: "Featured in Techeconomy (Aug 2025)", href: "https://techeconomy.ng/can-wealth-management-scale-without-losing-trust" },
     ],
   },
   {
