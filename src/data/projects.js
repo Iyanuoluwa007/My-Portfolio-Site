@@ -24,7 +24,7 @@ export const projects = [
   },
   {
     title: "NorrenWorld",
-    subtitle: "Contract · Norrenberger Financial Group",
+    subtitle: "Contract · Norrenberger Financial Group · Mar 2025 to Feb 2026",
     description: "Production investment app for Norrenberger Financial Group. Architected the full-stack layer behind portfolio management, analytics and goal-based investing. 18,642 first-time iOS downloads in 90 days (App Store Connect) and 7K+ Android downloads (Google Play Console).",
     tags: ["Contract", "Mobile", "Full-Stack", "FinTech"],
     links: [
@@ -34,7 +34,7 @@ export const projects = [
   },
   {
     title: "First Edge",
-    subtitle: "Contract · First Asset Management",
+    subtitle: "Contract · First Asset Management · Feb 2025 to Jan 2026",
     description: "Production mutual-fund investment app for First Asset Management (FirstHoldCo group). Built the mobile experience and supporting services for account access, payments, fund subscriptions and portfolio records. Named in ITPulse as one of the engineers behind it.",
     tags: ["Contract", "Mobile", "MVVM", "FinTech"],
     links: [
