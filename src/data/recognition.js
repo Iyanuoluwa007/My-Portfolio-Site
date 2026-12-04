@@ -11,9 +11,9 @@
 // refreshed daily by its "Update open-source stats" workflow (see
 // src/lib/openSource.js).
 export const openSourceFallback = {
-  updated: "2026-11-30",
-  totalMerged: 89,
-  totalRepos: 14,
+  updated: "2026-12-04",
+  totalMerged: 94,
+  totalRepos: 15,
   supervisionMerged: 28,
   supervisionStars: 51753,
   claudeMemStars: 120744,
