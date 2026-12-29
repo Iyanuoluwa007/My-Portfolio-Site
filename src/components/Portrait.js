@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const SRC = "/portrait.jpg";
+// Square close-up of the same photo, for the small round thumbnail.
+const AVATAR_SRC = "/portrait-avatar.jpg";
 const ALT = "Portrait of Iyanuoluwa Enoch Oke";
 
 // Avatar in the contact section that expands into a larger view on click,
@@ -68,13 +70,13 @@ export default function Portrait() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={SRC}
+            src={AVATAR_SRC}
             alt={ALT}
             width={92}
             height={92}
             loading="lazy"
             decoding="async"
-            style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 42%", display: "block" }}
+            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
           />
         </button>
 
