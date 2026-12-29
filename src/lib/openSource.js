@@ -5,21 +5,21 @@
 // profile README. Reading that file (instead of calling the GitHub API from
 // here) keeps the website and README in step and needs no API token.
 //
-// The page is revalidated at most once a day, so new figures appear within a
-// day of the workflow committing them. Any failure falls back to the figures
+// The page is refreshed at 12am UK time and at most hourly on visits, so new
+// figures appear soon after the workflow commits them. Any failure falls back to the figures
 // in src/data/recognition.js.
 
 import { openSourceFallback } from "@/data/recognition";
 
 const STATS_URL =
   "https://raw.githubusercontent.com/Iyanuoluwa007/Iyanuoluwa007/main/data/open-source.json";
-const ONE_DAY = 60 * 60 * 24;
+const ONE_HOUR = 60 * 60;
 
 const isCount = (n) => Number.isInteger(n) && n > 0;
 
 export async function getOpenSourceStats() {
   try {
-    const res = await fetch(STATS_URL, { next: { revalidate: ONE_DAY } });
+    const res = await fetch(STATS_URL, { next: { revalidate: ONE_HOUR } });
     if (!res.ok) return openSourceFallback;
     const data = await res.json();
 

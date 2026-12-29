@@ -1,3 +1,7 @@
+// Last known Zenodo totals (29 December 2026), used when the live ones cannot
+// be fetched (see src/lib/zenodo.js).
+export const zenodoFallback = { views: 785, downloads: 654 };
+
 // Publication metadata. To add a new publication, append an object here.
 // The Publications section renders entirely from this list.
 export const publications = [

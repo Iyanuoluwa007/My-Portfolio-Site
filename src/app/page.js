@@ -6,19 +6,21 @@ import Publications from "@/components/Publications";
 import Recognition from "@/components/Recognition";
 import Contact from "@/components/Contact";
 import { getOpenSourceStats } from "@/lib/openSource";
+import { getZenodoStats } from "@/lib/zenodo";
 
-// Re-render at most once a day so the open-source figures stay current.
-export const revalidate = 86400;
+// Refreshed at 12am UK time by /api/refresh, and at most hourly on visits so
+// figures that GitHub publishes late still appear the same day.
+export const revalidate = 3600;
 
 export default async function Home() {
-  const openSource = await getOpenSourceStats();
+  const [openSource, zenodo] = await Promise.all([getOpenSourceStats(), getZenodoStats()]);
   return (
     <>
       <Hero />
       <About />
       <Skills />
       <Projects />
-      <Publications />
+      <Publications zenodo={zenodo} />
       <Recognition openSource={openSource} />
       <Contact />
     </>

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { publications } from "@/data/publications";
+import { publications, zenodoFallback } from "@/data/publications";
 
 const inView = (delay = 0) => ({
   initial: { opacity: 0, y: 20 },
@@ -209,7 +209,7 @@ function PublicationCard({ pub, index }) {
   );
 }
 
-export default function Publications() {
+export default function Publications({ zenodo = zenodoFallback }) {
   return (
     <section id="publications" style={{ position: "relative", padding: "96px 0", overflow: "hidden" }}>
       <div className="orb" style={{ width: 400, height: 400, right: -100, top: "20%", background: "radial-gradient(circle, rgba(99,102,241,0.06), transparent 70%)" }} />
@@ -223,7 +223,7 @@ export default function Publications() {
           </h2>
           <p style={{ fontSize: 15, color: "#6C7D96", marginTop: 8, maxWidth: 520, lineHeight: 1.7, fontFamily: "'DM Sans',sans-serif", fontWeight: 300 }}>
             Technical reports (Zenodo) in AI governance, robotic perception, and embedded robotic systems:
-            785 views and 654 downloads across four reports.
+            {zenodo.views} views and {zenodo.downloads} downloads across four reports.
           </p>
         </motion.div>
 
