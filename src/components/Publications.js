@@ -223,7 +223,7 @@ export default function Publications() {
           </h2>
           <p style={{ fontSize: 15, color: "#6C7D96", marginTop: 8, maxWidth: 520, lineHeight: 1.7, fontFamily: "'DM Sans',sans-serif", fontWeight: 300 }}>
             Technical reports (Zenodo) in AI governance, robotic perception, and embedded robotic systems:
-            585 views and 446 downloads across four reports.
+            785 views and 654 downloads across four reports.
           </p>
         </motion.div>
 

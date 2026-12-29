@@ -23,12 +23,13 @@ export async function getOpenSourceStats() {
     if (!res.ok) return openSourceFallback;
     const data = await res.json();
 
-    const supervision = data.repos?.find((r) => r.repo === "roboflow/supervision");
+    const mergedIn = (repo) => data.repos?.find((r) => r.repo === repo)?.merged;
     const live = {
       updated: typeof data.updated === "string" ? data.updated : undefined,
       totalMerged: data.totalMerged,
       totalRepos: data.totalRepos,
-      supervisionMerged: supervision?.merged,
+      supervisionMerged: mergedIn("roboflow/supervision"),
+      skfolioMerged: mergedIn("skfolio/skfolio"),
       supervisionStars: data.stars?.["roboflow/supervision"],
       claudeMemStars: data.stars?.["thedotmack/claude-mem"],
     };

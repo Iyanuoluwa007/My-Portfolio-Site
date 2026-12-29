@@ -11,12 +11,13 @@
 // refreshed daily by its "Update open-source stats" workflow (see
 // src/lib/openSource.js).
 export const openSourceFallback = {
-  updated: "2026-12-04",
-  totalMerged: 94,
-  totalRepos: 15,
+  updated: "2026-12-29",
+  totalMerged: 143,
+  totalRepos: 21,
   supervisionMerged: 28,
-  supervisionStars: 51753,
-  claudeMemStars: 120744,
+  skfolioMerged: 8,
+  supervisionStars: 52362,
+  claudeMemStars: 124553,
 };
 
 const kStars = (n) => `${Math.floor(n / 1000)}K+`;
@@ -29,7 +30,7 @@ function openSourceHighlight(s) {
     org: "Microsoft Olive · Intel OpenVINO · Roboflow supervision · ROS 2 Navigation2 · claude-mem · PraisonAI",
     period: `Updated ${s.updated}`,
     description:
-      `Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Microsoft Visual Studio Code 1.147, Roboflow supervision 0.31.3 and REA agents. Listed as a creator of the skfolio v1.15.9 portfolio optimisation release, archived on Zenodo, following 3 merged pull requests. ${s.supervisionMerged} merged pull requests to supervision (${kStars(s.supervisionStars)} stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (${kStars(s.claudeMemStars)} stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.`,
+      `Merged contributions to widely used AI, computer vision and robotics infrastructure, including Microsoft Olive, Intel OpenVINO and Roboflow supervision. Credited by name in the release notes of Microsoft Visual Studio Code 1.147, Roboflow supervision 0.31.3 and REA agents. Listed as a creator of the skfolio v1.15.9 portfolio optimisation release, archived on Zenodo, with ${s.skfolioMerged} merged pull requests to the project to date. ${s.supervisionMerged} merged pull requests to supervision (${kStars(s.supervisionStars)} stars) put me in its top 20 all-time contributors, and I ranked #14 of 69 contributors to claude-mem (${kStars(s.claudeMemStars)} stars) over August to October 2026. My OpenVINO fix, shipped in the 2026.5 milestone, closed a Good First Issue that had been open since March 2024 after four earlier attempts by others.`,
     stats: [
       { value: String(s.totalMerged), label: "Merged pull requests" },
       { value: String(s.totalRepos), label: "Repositories" },
@@ -114,7 +115,7 @@ const otherHighlights = [
     org: "MervinPraison/PraisonAI",
     period: "2026",
     description:
-      "Ranked #24 of 66 contributors in 2026 to PraisonAI, an open-source multi-agent AI framework with nearly 10,000 GitHub stars. My contributions included improvements to agent termination and telemetry correctness, Windows compatibility, LiteLLM fallback support, and substantial hardening of the integration test suite.",
+      "Ranked #24 of 66 contributors in 2026 to PraisonAI, an open-source multi-agent AI framework with over 10,000 GitHub stars. My contributions included improvements to agent termination and telemetry correctness, Windows compatibility, LiteLLM fallback support, and substantial hardening of the integration test suite.",
     stats: [
       { value: "#24 of 66", label: "Contributors in 2026" },
       { value: "10", label: "Pull requests merged" },
